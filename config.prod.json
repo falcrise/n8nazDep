@@ -42,7 +42,8 @@
   },
 
   "postgres": {
-    "skuName": "GP_Standard_D2s_v3",
+    "skuName": "standard_d2s_v3",
+    "tier": "GeneralPurpose",
     "storageSizeGb": 128,
     "version": "16",
     "adminUser": "pgadmin",

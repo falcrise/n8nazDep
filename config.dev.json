@@ -12,7 +12,7 @@
     "logAnalyticsWorkspaceName": "Name of the Log Analytics Workspace"
   },
 
-  "subscriptionId": "fa30e859-4527-4fce-9aae-57953a33d343",
+  "subscriptionId": "c8e46a98-49eb-4a11-953f-aa99c9edc3d7",
   "location": "centralindia",
 
   "resourceGroupName": "rg-n8n-dev",
@@ -42,7 +42,8 @@
   },
 
   "postgres": {
-    "skuName": "B_Standard_B1ms",
+    "skuName": "standard_b1ms",
+    "tier": "Burstable",
     "storageSizeGb": 32,
     "version": "16",
     "adminUser": "pgadmin",

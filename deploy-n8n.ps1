@@ -326,6 +326,9 @@ function Ensure-PostgresServerAndDatabase {
     if ($null -eq $server) {
         Write-Step "Creating PostgreSQL Flexible Server: $ServerName (this may take several minutes)"
         
+        # Determine tier from config or default based on SKU pattern
+        $tier = if ($PostgresConfig.tier) { $PostgresConfig.tier } else { "GeneralPurpose" }
+        
         $createArgs = @(
             "postgres", "flexible-server", "create",
             "--resource-group", $ResourceGroupName,
@@ -336,7 +339,7 @@ function Ensure-PostgresServerAndDatabase {
             "--sku-name", $PostgresConfig.skuName,
             "--storage-size", $PostgresConfig.storageSizeGb,
             "--version", $PostgresConfig.version,
-            "--tier", "Burstable",
+            "--tier", $tier,
             "--output", "none"
         )
 
