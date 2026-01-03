@@ -12,13 +12,13 @@
     "logAnalyticsWorkspaceName": "Name of the Log Analytics Workspace"
   },
 
-  "subscriptionId": "00000000-0000-0000-0000-000000000000",
+  "subscriptionId": "<YOUR_AZURE_SUBSCRIPTION_ID>",
   "location": "westeurope",
 
   "resourceGroupName": "rg-n8n-prod",
   "containerAppsEnvName": "cae-n8n-prod",
   "containerAppName": "n8n-app-prod",
-  "postgresServerName": "pg-n8n-prod-unique456",
+  "postgresServerName": "<GLOBALLY_UNIQUE_POSTGRES_SERVER_NAME>",
   "postgresDbName": "n8ndb",
   "logAnalyticsWorkspaceName": "law-n8n-prod",
 
@@ -30,13 +30,13 @@
 
   "n8n": {
     "image": "n8nio/n8n:latest",
-    "host": "n8n.mycompany.com",
+    "host": "<YOUR_N8N_HOSTNAME>",
     "protocol": "https",
     "port": 5678,
     "basicAuthActive": true,
     "basicAuthUser": "admin",
-    "basicAuthPassword": "CHANGE_ME_ProdSecureP@ssword456!",
-    "encryptionKey": "CHANGE_ME_prod_encryption_key_must_be_at_least_32_chars_long_and_unique",
+    "basicAuthPassword": "<YOUR_N8N_BASIC_AUTH_PASSWORD>",
+    "encryptionKey": "<YOUR_N8N_ENCRYPTION_KEY_MIN_32_CHARS>",
     "logLevel": "info",
     "personalizationEnabled": false
   },
@@ -47,7 +47,7 @@
     "storageSizeGb": 128,
     "version": "16",
     "adminUser": "pgadmin",
-    "adminPassword": "CHANGE_ME_ProdPgSecureP@ss789!",
+    "adminPassword": "<YOUR_POSTGRES_ADMIN_PASSWORD>",
     "autoGrow": true,
     "publicAccess": {
       "enabled": true,

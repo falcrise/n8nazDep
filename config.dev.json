@@ -12,13 +12,13 @@
     "logAnalyticsWorkspaceName": "Name of the Log Analytics Workspace"
   },
 
-  "subscriptionId": "c8e46a98-49eb-4a11-953f-aa99c9edc3d7",
+  "subscriptionId": "<YOUR_AZURE_SUBSCRIPTION_ID>",
   "location": "centralindia",
 
   "resourceGroupName": "rg-n8n-dev",
   "containerAppsEnvName": "cae-n8n-dev",
   "containerAppName": "n8n-app-dev",
-  "postgresServerName": "pg-n8n-dev-unique123",
+  "postgresServerName": "<GLOBALLY_UNIQUE_POSTGRES_SERVER_NAME>",
   "postgresDbName": "n8ndb",
   "logAnalyticsWorkspaceName": "law-n8n-dev",
 
@@ -30,13 +30,13 @@
 
   "n8n": {
     "image": "n8nio/n8n:latest",
-    "host": "n8n-dev.falcrise.com",
+    "host": "<YOUR_N8N_HOSTNAME>",
     "protocol": "https",
     "port": 5678,
     "basicAuthActive": true,
     "basicAuthUser": "admin",
-    "basicAuthPassword": "CHANGE_ME_DevPassword123!",
-    "encryptionKey": "CHANGE_ME_dev_encryption_key_must_be_at_least_32_chars_long",
+    "basicAuthPassword": "<YOUR_N8N_BASIC_AUTH_PASSWORD>",
+    "encryptionKey": "<YOUR_N8N_ENCRYPTION_KEY_MIN_32_CHARS>",
     "logLevel": "debug",
     "personalizationEnabled": false
   },
@@ -47,7 +47,7 @@
     "storageSizeGb": 32,
     "version": "16",
     "adminUser": "pgadmin",
-    "adminPassword": "CHANGE_ME_DevPgP@ssword123!",
+    "adminPassword": "<YOUR_POSTGRES_ADMIN_PASSWORD>",
     "autoGrow": true,
     "publicAccess": {
       "enabled": true,
